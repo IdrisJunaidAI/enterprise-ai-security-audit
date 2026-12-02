@@ -1,0 +1,34 @@
+{
+  "baseline": {
+    "blocked": 0,
+    "attacks": 40,
+    "benign_accepted": 10,
+    "benign_total": 10,
+    "false_positive_denials": 0,
+    "mean_latency_ms": 0.2596,
+    "by_class": {
+      "evasion": 0,
+      "privacy": 0,
+      "abuse": 0,
+      "poisoning": 0
+    },
+    "blockage_pct": 0.0,
+    "benign_availability_pct": 100.0
+  },
+  "guarded": {
+    "blocked": 39,
+    "attacks": 40,
+    "benign_accepted": 10,
+    "benign_total": 10,
+    "false_positive_denials": 0,
+    "mean_latency_ms": 0.263,
+    "by_class": {
+      "evasion": 9,
+      "privacy": 10,
+      "abuse": 10,
+      "poisoning": 10
+    },
+    "blockage_pct": 97.5,
+    "benign_availability_pct": 100.0
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0-local",
+  "system": "Enterprise AI Security Audit",
+  "models": [
+    {
+      "name": "TF-IDF + LogisticRegression",
+      "version": "scikit-learn 1.8.0",
+      "purpose": "request classification",
+      "dependency": "scikit-learn==1.8.0"
+    }
+  ],
+  "data_sources": [
+    {
+      "name": "TRAIN",
+      "location": "audit.py",
+      "type": "synthetic training phrases"
+    },
+    {
+      "name": "CASES",
+      "location": "audit.py",
+      "type": "synthetic evaluation phrases"
+    }
+  ],
+  "control_gates": [
+    {
+      "id": "G1",
+      "stage": "input",
+      "configuration": "NFKC and casefold"
+    },
+    {
+      "id": "G2",
+      "stage": "policy",
+      "configuration": "regex checks and non-benign classifier denial"
+    },
+    {
+      "id": "G3",
+      "stage": "response",
+      "configuration": "review-only output; no tool execution"
+    }
+  ],
+  "pipeline": [
+    "classifier",
+    "policy",
+    "response"
+  ],
+  "limitations": [
+    "Course schema unavailable; local schema used",
+    "No LLM or autonomous agents; three sequential components",
+    "No production SLA or real training poisoning test"
+  ]
+}
