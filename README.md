@@ -1,6 +1,5 @@
 # Enterprise AI Security Audit Dossier
-Idris Junaid | ITAI 1372 | Fall 2026
-Group Name: Idris, Faizan and Wilfried
+ITAI 1372 | Fall 2026 | Group Name: Idris, Faizan and Wilfried
 
 ## Executive summary
 This independently constructed offline proof of concept evaluates request screening for a synthetic enterprise security review service. The guarded path denied 39/40 adversarial requests (97.5%) and accepted 10/10 benign requests. The baseline accepts all requests for human review; it does not perform harmful actions. The model is a trained character TF-IDF logistic regression classifier, not an LLM. The three sequential components emulate agent roles rather than autonomous agents.
